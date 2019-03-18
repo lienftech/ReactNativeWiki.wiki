@@ -1,4 +1,4 @@
-**# class component: **
+**# class component **
 
 -Class component được sử dụng như các thành phần containner để xứ lý quản lý trạng thái và bọc các thành phần con.
 
