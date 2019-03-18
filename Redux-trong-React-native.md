@@ -34,7 +34,7 @@ Trong Redux, tất cả state sẽ được lưu trữ dưới dạng object thu
 Không có phương thức **setter** tránh sự thay đổi tùy tiện gây khó khăn cho việc debug. Ta chỉ có thể thay đổi thông qua dispatch(action).
 ### b. 3 nguyên tắc của Redux
 - **Single source of truth**: State của toàn bộ ứng dụng được lưu trong trong 1 store duy nhất là 1 Object mô hình tree.
-- **State is read-only**: Chỉ có 1 cách duy nhất để thay đổi state đó là tạo ra một action (là 1 object mô tả những gì xảy ra)
+- **State is read-only**: Chỉ có 1 cách duy nhất để thay đổi state đó là dispatch một action (là 1 object mô tả những gì xảy ra)
 - **Changes are made with pure functions**: Để chỉ rõ state tree được thay đổi bởi 1 action bạn phải viết pure reducers 
 ### c. Nguyên lý vận hành
 ![Nguyên lý vận hành redux](https://itexpertvn.com/wp-content/uploads/2019/01/redux-architecture.png)
@@ -55,6 +55,5 @@ Không có phương thức **setter** tránh sự thay đổi tùy tiện gây k
 - **getState()**: Giúp lấy ra state hiện tại
 - **dispatch(action)**: Thực hiện gọi 1 action
 - **subscrible(listener)**:Nó có vai trò cực quan trọng, luôn luôn lắng nghe xem có thay đổi gì ko rồi ngay lập tức cập nhật ra View
-
 
 
