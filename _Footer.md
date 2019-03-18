@@ -1,4 +1,5 @@
 **# React- Native là gì?**
+
 Để hiểu rõ hơn về React-Native, cần tìm hiểu sự khác nhau giữa ReactJS và React-Native.
 ReactJS	React-Native.
 - ReactJS là một thư viện Javascript được tạo bởi Facebook nhằm giải quyết các vấn đề performance và khả năng tương thích cho các ứng dụng web. 	- React Native là một framework dùng để phát triển các ứng dụng cho mobile(Cụ thể là Android và IOS).
@@ -24,6 +25,7 @@ Cơ chế.
 Có thể giả định rằng React Native sẽ biên dịch ngôn ngữ JS code trực tiếp sang ngôn ngữ native tương ứng. Nhưng điều này thật sự khó khăn vì Objective C hay Java đều là những ngôn ngữ khá chặt chẽ. Thay vì thế, RN hoạt động một cách thông minh hơn. Về bản chất RN được xem như là một tập hợp các thành phần React (React components), mỗi component thế hiện tương ứng với view hay component nào đó của native.
 
 **### IDE**
+
 Một số IDE có thể sử dụng để quản lý code React-Native: VSC, Atom, SublimeText,…
 
 
