@@ -1,4 +1,4 @@
-****# # React- Native là gì?****
+![a](https://www.google.com/imgres?imgurl=https%3A%2F%2Fcdn1.medicalnewstoday.com%2Fcontent%2Fimages%2Farticles%2F322%2F322868%2Fgolden-retriever-puppy.jpg&imgrefurl=https%3A%2F%2Fwww.medicalnewstoday.com%2Farticles%2F322868.php&docid=zy7o1vNTZaWwDM&tbnid=wsZAvWshu1RTDM%3A&vet=10ahUKEwjJiNze34_hAhUR6LwKHUoRCPcQMwhpKAEwAQ..i&w=1100&h=734&bih=757&biw=1600&q=dog&ved=0ahUKEwjJiNze34_hAhUR6LwKHUoRCPcQMwhpKAEwAQ&iact=mrc&uact=8)****# # React- Native là gì?****
 
 Để hiểu rõ hơn về React-Native, cần tìm hiểu sự khác nhau giữa ReactJS và React-Native. 
 
