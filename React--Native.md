@@ -21,3 +21,4 @@ Sự khác biệt giữa Hybrib và Native.
 **# IDE**
 
 -Một số IDE có thể sử dụng để quản lý code React-Native: VSC, Atom, SublimeText,…
+![](https://cdn1.medicalnewstoday.com/content/images/articles/322/322868/golden-retriever-puppy.jpg)
