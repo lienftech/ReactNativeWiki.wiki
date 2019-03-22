@@ -1,4 +1,9 @@
 # 1. Cài đặt và cấu trúc thư mục của React-native với Redux
+Để tìm hiểu cách hoạt động của Redux, chúng ta sẽ tạo một ứng dụng đơn giản như thế này: 
+
+![View ứng dụng](https://scontent.fhan3-2.fna.fbcdn.net/v/t1.15752-9/55674651_224894458381943_4137062780412887040_n.png?_nc_cat=107&_nc_oc=AQn9hROkwVZgJSJJly0MtF2h1P22Zq4FLzg889KN4qZlMSECdltIJPvU8BCh1VGztaA&_nc_ht=scontent.fhan3-2.fna&oh=ca80aac68f098d883d50f9394e25e8f4&oe=5D02AC9D)
+
+Ứng dụng gồm 2 Button. Khi nhấn vào INCREASE, số sẽ tăng; nhấn vào DECREASE số sẽ giảm.
 Trong project của bạn chạy: npm i -s react-redux redux (i: install, -s: --save) để cài đặt redux.
 Sau khi install xong, bạn tạo cấu trúc thư mục như sau
 
