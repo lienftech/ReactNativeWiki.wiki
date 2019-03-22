@@ -88,7 +88,7 @@ export default store;
 ```
 Xong!... phần redux, giờ chúng ta đến phần View :D 
 
-View của chúng ta sẽ nhìn như thế này:
+Và View của chúng ta:
 
 ![View ứng dụng](https://scontent.fhan3-2.fna.fbcdn.net/v/t1.15752-9/55674651_224894458381943_4137062780412887040_n.png?_nc_cat=107&_nc_oc=AQn9hROkwVZgJSJJly0MtF2h1P22Zq4FLzg889KN4qZlMSECdltIJPvU8BCh1VGztaA&_nc_ht=scontent.fhan3-2.fna&oh=ca80aac68f098d883d50f9394e25e8f4&oe=5D02AC9D)
 
