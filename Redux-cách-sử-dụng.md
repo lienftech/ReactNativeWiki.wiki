@@ -82,3 +82,4 @@ const store = createStore(
 export default store;
 ```
 Xong!... phần redux, giờ chúng ta đến phần View :D 
+
