@@ -272,3 +272,10 @@ const styles = StyleSheet.create({
   },
 });
 ```
+Công việc cuối cùng chúng ta phải làm là đặt toàn bộ Component _Main_ vào trong cặp thẻ **Provider**
+```
+<Provider store={store}>
+    <Main />
+</Provider>
+```
+Done! Chúc ae thành công nhé!
